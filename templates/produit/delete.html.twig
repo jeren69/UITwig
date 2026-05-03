@@ -1,0 +1,33 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Delete Produits{% endblock %}
+
+{% block body %}
+<style>
+    
+    
+</style>
+
+<div class="example-wrapper">
+    <h1 class="titreh1">Deleted Produits</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Prix</th>
+                <th>Catégorie</th>
+            </tr>
+        </thead>  
+        <tbody>  
+            {% for produit in produits %}
+                <tr>
+                    <td>{{produit.nom}}</td>
+                    <td>{{produit.prix}}</td>
+                    <td>{{produit.categorie.nom}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+</div>
+{% endblock %}

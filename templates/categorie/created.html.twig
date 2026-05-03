@@ -1,0 +1,31 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Created Categories{% endblock %}
+
+{% block body %}
+<style>
+    
+    
+</style>
+
+<div class="example-wrapper">
+    <h1 class="titreh1">Categorie Created</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                
+            </tr>
+        </thead>  
+        <tbody> 
+            {% for categorie in categories %} 
+                <tr>
+                    <td>{{categorie.nom}}</td>
+                
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+</div>
+{% endblock %}

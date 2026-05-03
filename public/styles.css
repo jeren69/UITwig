@@ -1,0 +1,38 @@
+.example-wrapper {
+    width: auto;
+    text-align: center;
+}
+
+/* h1 {
+    width:auto;
+    border: 3px;
+    border-color: black;
+    background-color: rgb(19, 23, 24);
+} */
+
+.titreh1 {
+    width: auto;
+    margin-left:40%;
+    margin-right: 40%;
+    text-align: center;
+}
+
+table {
+    display: center;
+    width: 100%;
+    text-align: center;
+}
+
+td {
+    width: 50%;
+    background-color: rgb(182, 182, 149);
+    border-radius: 20%;
+}
+th {
+    width: 50%;
+    background-color: rgb(206, 238, 206);
+    border-style: double;
+    border:10px;
+    /* border-radius: 10%; */
+    border-color: black;
+}

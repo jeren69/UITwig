@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Deleted Categories{% endblock %}
+
+{% block body %}
+<style>
+    
+    
+</style>
+
+<div class="example-wrapper">
+    <div class="grid">
+    </div>
+    <div class="grid">
+        <h1>Categorie Deleted</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nom</th>
+                </tr>
+            </thead>  
+            <tbody> 
+                {% for categorie in categories %} 
+                    <tr>
+                        <td>{{categorie.nom}}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <div class="grid">
+    </div>
+</div>
+{% endblock %}
